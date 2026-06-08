@@ -1,9 +1,9 @@
-﻿<!DOCTYPE html>
-<html lang="pl">
+<!DOCTYPE html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Base Courier - Skrypty Tampermonkey</title>
+    <title>Base Courier - Tampermonkey Scripts</title>
     <style>
         * {
             box-sizing: border-box;
@@ -169,7 +169,7 @@
             font-size: 0.85rem;
         }
 
-        /* Kolory tagów dla różnych kurierów */
+        /* Courier tag colors */
         .feature-tag.inpost { background: rgba(255, 204, 0, 0.2); color: #ffcc00; }
         .feature-tag.dpd { background: rgba(220, 53, 69, 0.2); color: #ff6b7a; }
         .feature-tag.ups { background: rgba(54, 21, 5, 0.3); color: #ffb500; }
@@ -202,7 +202,7 @@
             height: 18px;
         }
 
-        /* Kolory przycisków dla kurierów */
+        /* Courier button colors */
         .install-btn.inpost { background: linear-gradient(135deg, #ffcc00 0%, #e6b800 100%); color: #000; }
         .install-btn.dpd { background: linear-gradient(135deg, #dc3545 0%, #b02a37 100%); }
         .install-btn.ups { background: linear-gradient(135deg, #361505 0%, #5a2a0a 100%); border: 1px solid #ffb500; }
@@ -281,7 +281,7 @@
             font-size: 11px;
         }
 
-        /* Responsywność */
+        /* Responsive */
         @media (max-width: 600px) {
             header h1 {
                 font-size: 1.8rem;
@@ -305,21 +305,21 @@
 <body>
     <div class="container">
         <header>
-            <h1>🚀 Base Courier Skrypty</h1>
-            <p>Narzędzia usprawniające pracę w panelu administracyjnym</p>
+            <h1>🚀 Base Courier Scripts</h1>
+            <p>Tools to streamline work in the admin panel</p>
         </header>
 
         <div class="requirements">
-            <h3>⚠️ Wymagania</h3>
+            <h3>⚠️ Requirements</h3>
             <p>
-                Przed instalacją skryptów upewnij się, że masz zainstalowane rozszerzenie 
-                <a href="https://www.tampermonkey.net/" target="_blank">Tampermonkey</a> 
-                w swojej przeglądarce (Chrome, Firefox, Edge, Safari).
+                Before installing scripts, make sure you have the
+                <a href="https://www.tampermonkey.net/" target="_blank">Tampermonkey</a>
+                extension installed in your browser (Chrome, Firefox, Edge, Safari).
             </p>
         </div>
 
-        <!-- GŁÓWNY SKRYPT -->
-        <h2 class="section-title">⭐ Główny skrypt <span>(zalecany)</span></h2>
+        <!-- MAIN SCRIPT -->
+        <h2 class="section-title">⭐ Main script <span>(recommended)</span></h2>
         <div class="scripts-grid">
             <div class="script-card featured">
                 <div class="script-header">
@@ -327,42 +327,42 @@
                         <h2>🛠️ Base Courier All-In-One</h2>
                         <span class="script-version">v2.5.0</span>
                     </div>
-                    <a href="scripts/Base Courier-all-in-one-v2.user.js" class="install-btn">
+                    <a href="scripts/basecourier-all-in-one-v2.user.js" class="install-btn">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                             <polyline points="7 10 12 15 17 10"></polyline>
                             <line x1="12" y1="15" x2="12" y2="3"></line>
                         </svg>
-                        Zainstaluj
+                        Install
                     </a>
                 </div>
                 <p class="script-description">
-                    Kompletny zestaw narzędzi do panelu Base Courier. Zawiera tryb ciemny, szybkie wyszukiwanie przesyłek, klientów i faktur, 
-                    ochronę przed przypadkowym wejściem w obciążające zakładki, podgląd zestawień XLSX, kopiowanie danych, narzędzia API i wiele więcej.
+                    Complete set of tools for the Base Courier panel. Includes dark mode, quick search for shipments, clients and invoices,
+                    protection against accidentally opening heavy tabs, XLSX report preview, data copying, API tools, and more.
                 </p>
                 <div class="script-features">
-                    <h4>Funkcje</h4>
+                    <h4>Features</h4>
                     <div class="features-list">
-                        <span class="feature-tag">🌙 Tryb ciemny</span>
-                        <span class="feature-tag">🔍 Szybkie wyszukiwanie</span>
-                        <span class="feature-tag">📦 Wyszukiwarka przesyłek</span>
-                        <span class="feature-tag">👤 Wyszukiwarka klientów</span>
-                        <span class="feature-tag">🧾 Wyszukiwarka faktur</span>
-                        <span class="feature-tag">🛡️ Ochrona przed blokadą</span>
-                        <span class="feature-tag">📊 Podgląd XLSX</span>
-                        <span class="feature-tag">📋 Kopiowanie danych</span>
-                        <span class="feature-tag">🛠️ Narzędzia API</span>
-                        <span class="feature-tag">⏱️ Licznik czasu</span>
-                        <span class="feature-tag">⚙️ Panel ustawień</span>
+                        <span class="feature-tag">🌙 Dark mode</span>
+                        <span class="feature-tag">🔍 Quick search</span>
+                        <span class="feature-tag">📦 Shipment search</span>
+                        <span class="feature-tag">👤 Client search</span>
+                        <span class="feature-tag">🧾 Invoice search</span>
+                        <span class="feature-tag">🛡️ Block protection</span>
+                        <span class="feature-tag">📊 XLSX preview</span>
+                        <span class="feature-tag">📋 Data copying</span>
+                        <span class="feature-tag">🛠️ API tools</span>
+                        <span class="feature-tag">⏱️ Timer</span>
+                        <span class="feature-tag">⚙️ Settings panel</span>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- SKRYPTY AUTO PICKUP -->
-        <h2 class="section-title">🚚 Auto Pickup <span>(zamawianie kuriera)</span></h2>
+        <!-- AUTO PICKUP SCRIPTS -->
+        <h2 class="section-title">🚚 Auto Pickup <span>(ordering courier)</span></h2>
         <div class="scripts-grid">
-            
+
             <!-- InPost Auto Pickup -->
             <div class="script-card">
                 <div class="script-header">
@@ -370,23 +370,23 @@
                         <h2>📦 InPost Auto Pickup</h2>
                         <span class="script-version">v2.9</span>
                     </div>
-                    <a href="scripts/Base Courier-inpost-auto-pickup.user.js" class="install-btn inpost">
+                    <a href="scripts/basecourier-inpost-auto-pickup.user.js" class="install-btn inpost">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                             <polyline points="7 10 12 15 17 10"></polyline>
                             <line x1="12" y1="15" x2="12" y2="3"></line>
                         </svg>
-                        Zainstaluj
+                        Install
                     </a>
                 </div>
                 <p class="script-description">
-                    Automatyzuje zamawianie kuriera InPost. Obsługuje wybór między adresem standardowym a niestandardowym. 
-                    E-mail zawsze pobierany z głównego Nadawcy.
+                    Automates InPost courier ordering. Supports selection between standard and custom pickup address.
+                    Email is always fetched from the main Sender.
                 </p>
                 <div class="features-list">
                     <span class="feature-tag inpost">InPost</span>
-                    <span class="feature-tag">Auto-wypełnianie</span>
-                    <span class="feature-tag">Wybór adresu</span>
+                    <span class="feature-tag">Auto-fill</span>
+                    <span class="feature-tag">Address selection</span>
                 </div>
             </div>
 
@@ -397,24 +397,24 @@
                         <h2>🔴 DPD Auto Pickup</h2>
                         <span class="script-version">v1.9</span>
                     </div>
-                    <a href="scripts/Base Courier-dpd-auto-pickup.user.js" class="install-btn dpd">
+                    <a href="scripts/basecourier-dpd-auto-pickup.user.js" class="install-btn dpd">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                             <polyline points="7 10 12 15 17 10"></polyline>
                             <line x1="12" y1="15" x2="12" y2="3"></line>
                         </svg>
-                        Zainstaluj
+                        Install
                     </a>
                 </div>
                 <p class="script-description">
-                    Automatyzuje zamawianie kuriera DPD. Wykrywa przesyłki DPD i automatycznie wypełnia formularz zamówienia kuriera.
-                    Zawiera fix telefonu, auto-wypełnianie wagi i wymiarów przesyłki.
+                    Automates DPD courier ordering. Detects DPD shipments and automatically fills the courier order form.
+                    Includes phone fix, auto-fill of shipment weight and dimensions.
                 </p>
                 <div class="features-list">
                     <span class="feature-tag dpd">DPD</span>
-                    <span class="feature-tag">Auto-wypełnianie</span>
-                    <span class="feature-tag">Fix telefonu</span>
-                    <span class="feature-tag">Waga i wymiary</span>
+                    <span class="feature-tag">Auto-fill</span>
+                    <span class="feature-tag">Phone fix</span>
+                    <span class="feature-tag">Weight &amp; dimensions</span>
                 </div>
             </div>
 
@@ -425,25 +425,25 @@
                         <h2>🟤 UPS Auto Pickup</h2>
                         <span class="script-version">v2.2</span>
                     </div>
-                    <a href="scripts/Base Courier-ups-auto-pickup.user.js" class="install-btn ups">
+                    <a href="scripts/basecourier-ups-auto-pickup.user.js" class="install-btn ups">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                             <polyline points="7 10 12 15 17 10"></polyline>
                             <line x1="12" y1="15" x2="12" y2="3"></line>
                         </svg>
-                        Zainstaluj
+                        Install
                     </a>
                 </div>
                 <p class="script-description">
-                    Automatyzuje zamawianie kuriera UPS (nowy formularz Angular). Wykrywa UPS po numerze listu (1Z...) lub nazwie konta. 
-                    Obsługuje niestandardowy adres odbioru (NST), email nadawcy i wagę przesyłki. Usuwa polskie znaki.
+                    Automates UPS courier ordering (new Angular form). Detects UPS by tracking number (1Z...) or account name.
+                    Supports custom pickup address (NST), sender email and shipment weight. Removes Polish characters.
                 </p>
                 <div class="features-list">
                     <span class="feature-tag ups">UPS</span>
-                    <span class="feature-tag">Auto-wypełnianie</span>
-                    <span class="feature-tag">Usuwanie PL znaków</span>
-                    <span class="feature-tag">Niestandardowy adres</span>
-                    <span class="feature-tag">Waga przesyłki</span>
+                    <span class="feature-tag">Auto-fill</span>
+                    <span class="feature-tag">Polish char removal</span>
+                    <span class="feature-tag">Custom address</span>
+                    <span class="feature-tag">Shipment weight</span>
                 </div>
             </div>
 
@@ -454,23 +454,23 @@
                         <h2>🟣 FedEx Auto Pickup</h2>
                         <span class="script-version">v1.4</span>
                     </div>
-                    <a href="scripts/Base Courier-fedex-auto-pickup.user.js" class="install-btn fedex">
+                    <a href="scripts/basecourier-fedex-auto-pickup.user.js" class="install-btn fedex">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                             <polyline points="7 10 12 15 17 10"></polyline>
                             <line x1="12" y1="15" x2="12" y2="3"></line>
                         </svg>
-                        Zainstaluj
+                        Install
                     </a>
                 </div>
                 <p class="script-description">
-                    Automatyzuje zamawianie kuriera FedEx. Obsługuje niestandardowy adres odbioru. 
-                    Zachowuje polskie znaki w formularzu.
+                    Automates FedEx courier ordering. Supports custom pickup address.
+                    Preserves Polish characters in the form.
                 </p>
                 <div class="features-list">
                     <span class="feature-tag fedex">FedEx</span>
-                    <span class="feature-tag">Auto-wypełnianie</span>
-                    <span class="feature-tag">Niestandardowy adres</span>
+                    <span class="feature-tag">Auto-fill</span>
+                    <span class="feature-tag">Custom address</span>
                 </div>
             </div>
 
@@ -481,18 +481,18 @@
                         <h2>🔵 GLS Auto Email (Freshdesk)</h2>
                         <span class="script-version">v1.3</span>
                     </div>
-                    <a href="scripts/Base Courier-gls-auto-email.user.js" class="install-btn gls">
+                    <a href="scripts/basecourier-gls-auto-email.user.js" class="install-btn gls">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                             <polyline points="7 10 12 15 17 10"></polyline>
                             <line x1="12" y1="15" x2="12" y2="3"></line>
                         </svg>
-                        Zainstaluj
+                        Install
                     </a>
                 </div>
                 <p class="script-description">
-                    Szybkie zamawianie kuriera GLS przez Freshdesk. Automatycznie tworzy wiadomość email 
-                    i uzupełnia pola (Grupa, Typ, Przewoźnik).
+                    Quick GLS courier ordering via Freshdesk. Automatically creates an email message
+                    and fills in fields (Group, Type, Carrier).
                 </p>
                 <div class="features-list">
                     <span class="feature-tag gls">GLS</span>
@@ -508,145 +508,143 @@
                         <h2>🔴 Poczta Polska Auto Pickup</h2>
                         <span class="script-version">v1.8</span>
                     </div>
-                    <a href="scripts/Base Courier-poczta-polska-auto-pickup.user.js" class="install-btn" style="background: linear-gradient(135deg, #d40000 0%, #a00000 100%); border: 1px solid #ffcc00;">
+                    <a href="scripts/basecourier-poczta-polska-auto-pickup.user.js" class="install-btn" style="background: linear-gradient(135deg, #d40000 0%, #a00000 100%); border: 1px solid #ffcc00;">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                             <polyline points="7 10 12 15 17 10"></polyline>
                             <line x1="12" y1="15" x2="12" y2="3"></line>
                         </svg>
-                        Zainstaluj
+                        Install
                     </a>
                 </div>
                 <p class="script-description">
-                    Automatyzuje zamawianie kuriera Pocztex przez portal E-nadawca. Full Auto: pobiera dane, 
-                    loguje, szuka przesyłki i wypełnia formularz zamówienia kuriera.
+                    Automates Pocztex courier ordering via the E-nadawca portal. Full Auto: fetches data,
+                    logs in, finds the shipment and fills the courier order form.
                 </p>
                 <div class="features-list">
                     <span class="feature-tag" style="background: rgba(212, 0, 0, 0.2); color: #ff6b6b;">Poczta Polska</span>
                     <span class="feature-tag">E-nadawca</span>
                     <span class="feature-tag">Full Auto</span>
-                    <span class="feature-tag">Niestandardowy adres</span>
+                    <span class="feature-tag">Custom address</span>
                 </div>
             </div>
 
         </div>
 
-        <!-- INNE SKRYPTY -->
-        <h2 class="section-title">🔧 Narzędzia dodatkowe</h2>
+        <!-- OTHER SCRIPTS -->
+        <h2 class="section-title">🔧 Additional tools</h2>
         <div class="scripts-grid">
 
-            <!-- InPost Reklamacje -->
+            <!-- InPost Claims -->
             <div class="script-card">
                 <div class="script-header">
                     <div class="script-info">
-                        <h2>⚠️ InPost Auto Reklamacje</h2>
+                        <h2>⚠️ InPost Auto Claims</h2>
                         <span class="script-version">v3.0</span>
                     </div>
-                    <a href="scripts/Base Courier-inpost-reklamacje.user.js" class="install-btn inpost">
+                    <a href="scripts/basecourier-inpost-reklamacje.user.js" class="install-btn inpost">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                             <polyline points="7 10 12 15 17 10"></polyline>
                             <line x1="12" y1="15" x2="12" y2="3"></line>
                         </svg>
-                        Zainstaluj
+                        Install
                     </a>
                 </div>
                 <p class="script-description">
-                    Automatycznie wypełnia formularz reklamacyjny InPost na podstawie danych z przesyłki. 
-                    Ignoruje przesyłki FedEx (fix konfliktu). Fix podwójnego wyświetlania na panelu.
+                    Automatically fills the InPost claim form based on shipment data.
+                    Ignores FedEx shipments (conflict fix). Fix for double display on the panel.
                 </p>
                 <div class="features-list">
                     <span class="feature-tag inpost">InPost</span>
-                    <span class="feature-tag">Reklamacje</span>
-                    <span class="feature-tag">Auto-wypełnianie</span>
+                    <span class="feature-tag">Claims</span>
+                    <span class="feature-tag">Auto-fill</span>
                 </div>
             </div>
 
-            <!-- DHL Reklamacje -->
+            <!-- DHL Claims -->
             <div class="script-card">
                 <div class="script-header">
                     <div class="script-info">
-                        <h2>⚠️ DHL Auto Reklamacje</h2>
+                        <h2>⚠️ DHL Auto Claims</h2>
                         <span class="script-version">v1.4</span>
                     </div>
-                    <a href="scripts/Base Courier-dhl-reklamacje.user.js" class="install-btn" style="background: linear-gradient(135deg, #ffcc00 0%, #cc0000 100%);">
+                    <a href="scripts/basecourier-dhl-reklamacje.user.js" class="install-btn" style="background: linear-gradient(135deg, #ffcc00 0%, #cc0000 100%);">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                             <polyline points="7 10 12 15 17 10"></polyline>
                             <line x1="12" y1="15" x2="12" y2="3"></line>
                         </svg>
-                        Zainstaluj
+                        Install
                     </a>
                 </div>
                 <p class="script-description">
-                    Automatycznie wypełnia formularz reklamacyjny DHL na podstawie danych z przesyłki. 
-                    Przed przejściem na stronę DHL umożliwia wybór rodzaju reklamacji.
+                    Automatically fills the DHL claim form based on shipment data.
+                    Before navigating to the DHL website, allows selecting the claim type.
                 </p>
                 <div class="features-list">
                     <span class="feature-tag" style="background: rgba(204, 0, 0, 0.2); color: #ff6b6b;">DHL</span>
-                    <span class="feature-tag">Reklamacje</span>
-                    <span class="feature-tag">Auto-wypełnianie</span>
-                    <span class="feature-tag">Wybór rodzaju</span>
+                    <span class="feature-tag">Claims</span>
+                    <span class="feature-tag">Auto-fill</span>
+                    <span class="feature-tag">Type selection</span>
                 </div>
             </div>
 
-            <!-- Poczta Polska Reklamacje -->
-
-            <!-- DPD Reklamacje -->
+            <!-- DPD Claims -->
             <div class="script-card">
                 <div class="script-header">
                     <div class="script-info">
-                        <h2>⚠️ DPD Auto Reklamacje</h2>
+                        <h2>⚠️ DPD Auto Claims</h2>
                         <span class="script-version">v1.1</span>
                     </div>
-                    <a href="scripts/Base Courier-dpd-reklamacje.user.js" class="install-btn dpd">
+                    <a href="scripts/basecourier-dpd-auto-reklamacja.user.js" class="install-btn dpd">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                             <polyline points="7 10 12 15 17 10"></polyline>
                             <line x1="12" y1="15" x2="12" y2="3"></line>
                         </svg>
-                        Zainstaluj
+                        Install
                     </a>
                 </div>
                 <p class="script-description">
-                    Automatycznie wypełnia formularz reklamacyjny DPD (zgloszenia.dpd.com.pl). 
-                    Wybór powodu reklamacji na panelu Base Courier, auto-wypełnianie danych firmy, nr konta i adresu.
+                    Automatically fills the DPD claim form (zgloszenia.dpd.com.pl).
+                    Select claim reason on the Base Courier panel, auto-fill company data, account number and address.
                 </p>
                 <div class="features-list">
                     <span class="feature-tag dpd">DPD</span>
-                    <span class="feature-tag">Reklamacje</span>
-                    <span class="feature-tag">Auto-wypełnianie</span>
-                    <span class="feature-tag">Wybór powodu</span>
-                    <span class="feature-tag">8 typów zgłoszeń</span>
+                    <span class="feature-tag">Claims</span>
+                    <span class="feature-tag">Auto-fill</span>
+                    <span class="feature-tag">Reason selection</span>
+                    <span class="feature-tag">8 claim types</span>
                 </div>
             </div>
 
-            <!-- Poczta Polska Reklamacje -->
+            <!-- Poczta Polska Claims -->
             <div class="script-card">
                 <div class="script-header">
                     <div class="script-info">
-                        <h2>⚠️ Poczta Polska Reklamacje</h2>
+                        <h2>⚠️ Poczta Polska Claims</h2>
                         <span class="script-version">v1.1</span>
                     </div>
-                    <a href="scripts/Base Courier-pp-reklamacje.user.js" class="install-btn" style="background: linear-gradient(135deg, #d40000 0%, #a00000 100%); border: 1px solid #ffcc00;">
+                    <a href="scripts/basecourier-pp-reklamacje.user.js" class="install-btn" style="background: linear-gradient(135deg, #d40000 0%, #a00000 100%); border: 1px solid #ffcc00;">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                             <polyline points="7 10 12 15 17 10"></polyline>
                             <line x1="12" y1="15" x2="12" y2="3"></line>
                         </svg>
-                        Zainstaluj
+                        Install
                     </a>
                 </div>
                 <p class="script-description">
-                    Automatyczne składanie reklamacji Poczta Polska/Pocztex przez E-nadawca. Wybór rodzaju reklamacji 
-                    na panelu Base Courier, auto-nawigacja do przesyłki, wybór kategorii i wypełnienie formularza odszkodowania.
+                    Automatic claim filing for Poczta Polska/Pocztex via E-nadawca. Select claim type on the Base Courier panel,
+                    auto-navigate to the shipment, select category and fill out the compensation form.
                 </p>
                 <div class="features-list">
                     <span class="feature-tag" style="background: rgba(212, 0, 0, 0.2); color: #ff6b6b;">Poczta Polska</span>
                     <span class="feature-tag">E-nadawca</span>
-                    <span class="feature-tag">Reklamacje</span>
-                    <span class="feature-tag">Wybór rodzaju</span>
-                    <span class="feature-tag">Auto-nawigacja</span>
+                    <span class="feature-tag">Claims</span>
+                    <span class="feature-tag">Type selection</span>
+                    <span class="feature-tag">Auto-navigation</span>
                 </div>
             </div>
 
@@ -657,37 +655,37 @@
                         <h2>📑 Smart Copy (Split)</h2>
                         <span class="script-version">v1.4</span>
                     </div>
-                    <a href="scripts/Base Courier-smart-copy.user.js" class="install-btn">
+                    <a href="scripts/basecourier-smart-copy.user.js" class="install-btn">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                             <polyline points="7 10 12 15 17 10"></polyline>
                             <line x1="12" y1="15" x2="12" y2="3"></line>
                         </svg>
-                        Zainstaluj
+                        Install
                     </a>
                 </div>
                 <p class="script-description">
-                    Dodaje ikonki kopiowania do KAŻDEJ linii adresu oddzielnie (Miasto, Kod, Ulica). 
-                    Wersja "Split" dla precyzyjnego kopiowania danych.
+                    Adds copy icons to EACH address line separately (City, Postal Code, Street).
+                    "Split" version for precise data copying.
                 </p>
                 <div class="features-list">
-                    <span class="feature-tag">📋 Kopiowanie</span>
-                    <span class="feature-tag">Linie adresu</span>
+                    <span class="feature-tag">📋 Copy</span>
+                    <span class="feature-tag">Address lines</span>
                     <span class="feature-tag">Split</span>
                 </div>
             </div>
 
         </div>
 
-        <!-- GENERATORY DOKUMENTÓW -->
-        <h2 class="section-title">📄 Generatory dokumentów</h2>
+        <!-- DOCUMENT GENERATORS -->
+        <h2 class="section-title">📄 Document generators</h2>
         <div class="scripts-grid">
 
-            <!-- Generator Noty Księgowej -->
+            <!-- Credit Note Generator -->
             <div class="script-card">
                 <div class="script-header">
                     <div class="script-info">
-                        <h2>📄 Generator Noty Księgowej</h2>
+                        <h2>📄 Credit Note Generator</h2>
                         <span class="script-version">FedEx</span>
                     </div>
                     <a href="nota-ksiegowa.html" class="install-btn fedex" style="background: linear-gradient(135deg, #4b0082 0%, #6a0dad 100%);">
@@ -698,27 +696,27 @@
                             <line x1="16" y1="17" x2="8" y2="17"></line>
                             <polyline points="10 9 9 9 8 9"></polyline>
                         </svg>
-                        Otwórz generator
+                        Open generator
                     </a>
                 </div>
                 <p class="script-description">
-                    Generuje noty księgowe dla odszkodowań FedEx. Wypełnij formularz, a strona wygeneruje 
-                    gotowy dokument PDF. Numer konta bankowego jest już uzupełniony.
+                    Generates credit notes for FedEx compensation claims. Fill in the form and the page will generate
+                    a ready PDF document. The bank account number is already filled in.
                 </p>
                 <div class="features-list">
                     <span class="feature-tag fedex">FedEx</span>
                     <span class="feature-tag">📄 PDF</span>
-                    <span class="feature-tag">Odszkodowania</span>
-                    <span class="feature-tag">Nota księgowa</span>
+                    <span class="feature-tag">Compensation</span>
+                    <span class="feature-tag">Credit note</span>
                 </div>
             </div>
 
-            <!-- Filtr CSV -->
+            <!-- CSV Filter -->
             <div class="script-card">
                 <div class="script-header">
                     <div class="script-info">
-                        <h2>📊 Filtr CSV</h2>
-                        <span class="script-version">Raporty</span>
+                        <h2>📊 CSV Filter</h2>
+                        <span class="script-version">Reports</span>
                     </div>
                     <a href="csv-filter.html" class="install-btn" style="background: linear-gradient(135deg, #00bcd4 0%, #0097a7 100%);">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -726,27 +724,27 @@
                             <polyline points="14 2 14 8 20 8"></polyline>
                             <line x1="9" y1="15" x2="15" y2="15"></line>
                         </svg>
-                        Otwórz filtr
+                        Open filter
                     </a>
                 </div>
                 <p class="script-description">
-                    Usuwa zbędne kolumny z raportów CSV. Automatycznie wykrywa i usuwa kolumny takie jak: 
-                    ubezpieczenie, stawka VAT, id_usera, nr_faktury i inne niepotrzebne dane.
+                    Removes unnecessary columns from CSV reports. Automatically detects and removes columns such as:
+                    insurance, VAT rate, user_id, invoice_no and other unnecessary data.
                 </p>
                 <div class="features-list">
                     <span class="feature-tag">📊 CSV</span>
-                    <span class="feature-tag">Filtrowanie</span>
-                    <span class="feature-tag">Raporty</span>
-                    <span class="feature-tag">20 kolumn</span>
+                    <span class="feature-tag">Filtering</span>
+                    <span class="feature-tag">Reports</span>
+                    <span class="feature-tag">20 columns</span>
                 </div>
             </div>
 
-            <!-- Generator Raportu Szczegółowego -->
+            <!-- Detailed Report Generator -->
             <div class="script-card">
                 <div class="script-header">
                     <div class="script-info">
-                        <h2>📊 Generator Raportu Szczegółowego</h2>
-                        <span class="script-version">Raporty</span>
+                        <h2>📊 Detailed Report Generator</h2>
+                        <span class="script-version">Reports</span>
                     </div>
                     <a href="raport-generator.html" class="install-btn" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -754,70 +752,69 @@
                             <path d="M3 5v14a2 2 0 0 0 2 2h16v-5"></path>
                             <path d="M18 12a2 2 0 0 0 0 4h4v-4Z"></path>
                         </svg>
-                        Otwórz generator
+                        Open generator
                     </a>
                 </div>
                 <p class="script-description">
-                    Generuje raporty szczegółowe zamówień bez ładowania listy 35 000 klientów. 
-                    Wystarczy wpisać ID klienta i zakres dat. Wymaga zalogowania w panelu Base Courier.
+                    Generates detailed order reports without loading the list of 35,000 clients.
+                    Just enter the client ID and date range. Requires being logged in to the Base Courier panel.
                 </p>
                 <div class="features-list">
-                    <span class="feature-tag">📊 Raporty</span>
-                    <span class="feature-tag">⚡ Szybkie</span>
-                    <span class="feature-tag">🎯 Po ID klienta</span>
-                    <span class="feature-tag">Bez ładowania</span>
+                    <span class="feature-tag">📊 Reports</span>
+                    <span class="feature-tag">⚡ Fast</span>
+                    <span class="feature-tag">🎯 By client ID</span>
+                    <span class="feature-tag">No loading</span>
                 </div>
             </div>
 
         </div>
 
         <div class="instructions">
-            <h3>📖 Jak zainstalować?</h3>
+            <h3>📖 How to install?</h3>
             <div class="steps">
                 <div class="step">
                     <div class="step-number"></div>
                     <div class="step-content">
-                        <h4>Kliknij przycisk "Zainstaluj"</h4>
-                        <p>Przy wybranym skrypcie kliknij kolorowy przycisk instalacji.</p>
+                        <h4>Click the "Install" button</h4>
+                        <p>Click the colored install button next to the selected script.</p>
                     </div>
                 </div>
                 <div class="step">
                     <div class="step-number"></div>
                     <div class="step-content">
-                        <h4>Potwierdź instalację</h4>
-                        <p>Tampermonkey otworzy nową kartę z podglądem skryptu. Kliknij "Zainstaluj" lub "Install".</p>
+                        <h4>Confirm installation</h4>
+                        <p>Tampermonkey will open a new tab with the script preview. Click "Install".</p>
                     </div>
                 </div>
                 <div class="step">
                     <div class="step-number"></div>
                     <div class="step-content">
-                        <h4>Gotowe!</h4>
-                        <p>Odśwież stronę Base Courier - skrypt zacznie działać automatycznie.</p>
+                        <h4>Done!</h4>
+                        <p>Refresh the Base Courier page — the script will start working automatically.</p>
                     </div>
                 </div>
             </div>
         </div>
 
         <div class="instructions" style="margin-top: 20px;">
-            <h3>🔄 Jak zaktualizować?</h3>
+            <h3>🔄 How to update?</h3>
             <p style="color: #aaa; line-height: 1.6;">
-                Wystarczy ponownie kliknąć "Zainstaluj" - Tampermonkey wykryje że skrypt już istnieje 
-                i zaproponuje aktualizację. Możesz też włączyć automatyczne aktualizacje w ustawieniach Tampermonkey.
+                Just click "Install" again — Tampermonkey will detect that the script already exists
+                and offer an update. You can also enable automatic updates in Tampermonkey settings.
             </p>
         </div>
 
         <div class="instructions" style="margin-top: 20px;">
-            <h3>❓ Problemy z instalacją?</h3>
+            <h3>❓ Installation problems?</h3>
             <p style="color: #aaa; line-height: 1.6;">
-                Jeśli przycisk nie działa, kliknij na niego prawym przyciskiem myszy → "Kopiuj adres linku" 
-                → Wklej w nowej karcie przeglądarki. Tampermonkey powinien automatycznie rozpoznać skrypt.
+                If the button doesn't work, right-click it &rarr; "Copy link address"
+                &rarr; Paste in a new browser tab. Tampermonkey should automatically recognize the script.
             </p>
         </div>
 
         <footer>
-            <p>Base Courier Scripts • Ostatnia aktualizacja: Marzec 2026</p>
+            <p>Base Courier Scripts &bull; Last updated: March 2026</p>
         </footer>
     </div>
 </body>
 </html>
-
